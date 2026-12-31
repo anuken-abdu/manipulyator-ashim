@@ -341,12 +341,12 @@ h1,h2,h3,.disp{font-family:'Oswald',sans-serif;font-weight:700;text-transform:up
 function gtag_report_conversion(url){
   var cb=function(){ if(typeof(url)!=='undefined'){ window.location=url; } };
   if(typeof gtag==='function'){
-    gtag('event','conversion',{'send_to':'AW-18448767647/jLWyCLz8zfkcEJ-1h91E','value':1.0,'currency':'USD','event_callback':cb});
+    gtag('event','conversion',{'send_to':'AW-18448767647/uwDNCLvWhNkdEJ-1h91E','value':1.0,'currency':'USD','event_callback':cb});
   } else if(typeof url!=='undefined'){ window.location=url; }
   return false;
 }
 (function(){
-  function send(){ try{ gtag('event','conversion',{'send_to':'AW-18448767647/jLWyCLz8zfkcEJ-1h91E','value':1.0,'currency':'USD'}); }catch(e){} }
+  function send(){ try{ gtag('event','conversion',{'send_to':'AW-18448767647/uwDNCLvWhNkdEJ-1h91E','value':1.0,'currency':'USD'}); }catch(e){} }
   window.gtagConvSend=send;
   document.querySelectorAll('a[href^="https://wa.me/77070020067"],a[href^="tel:"]').forEach(function(a){ a.addEventListener('click',send); });
 })();
